@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#0B2545">
-  <meta name="description" content="A ACERVOR transforma o recrutamento através da tecnologia. Soluções para aproximar empresas, profissionais de Recursos Humanos e talentos em Angola.">
+  <meta name="description" content="A ACERVOR é uma empresa angolana de tecnologia de recrutamento. Desenvolvemos soluções para modernizar o recrutamento e a selecção, aproximando organizações, profissionais de RH e talentos.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="ACERVOR — Tecnologia para transformar o recrutamento">
-  <meta property="og:description" content="Recrutamento mais inteligente, integrado e humano.">
+  <meta property="og:description" content="Tecnologia para transformar o recrutamento. Uma experiência mais inteligente, integrada e humana.">
   <meta property="og:url" content="https://acervor.vercel.app/">
   <link rel="canonical" href="https://acervor.vercel.app/">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -23,7 +23,12 @@
   .brand-stage:before,.brand-stage:after{content:"";position:absolute;border:1px solid #0b25451a;border-radius:50%;z-index:-1}
   .brand-stage:before{width:390px;height:390px;box-shadow:0 0 0 42px #0b254506,0 0 0 84px #0b254503}
   .brand-stage:after{width:300px;height:300px;border-style:dashed}
-  .hero-logo{display:block;width:min(100%,510px);height:auto;filter:drop-shadow(0 18px 22px #0b254510)}
+  .symbol-panel{position:relative;width:min(100%,480px);min-height:350px;padding:46px 40px 38px;border-radius:4px;background:#fff;box-shadow:0 28px 70px #0b254510;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;overflow:hidden}
+  .symbol-panel:before{content:"";position:absolute;right:-115px;top:-140px;width:340px;height:340px;border:1px solid #0b254512;border-radius:50%;box-shadow:0 0 0 35px #0b254505,0 0 0 70px #0b254503}
+  .hero-symbol{position:relative;z-index:1;width:min(100%,350px);height:auto;display:block}
+  .symbol-rule{position:relative;z-index:1;width:52px;height:2px;background:var(--blue);margin:32px 0 16px}
+  .symbol-panel p{position:relative;z-index:1;margin:0;color:var(--blue);font:700 1.15rem/1.35 Manrope,sans-serif;letter-spacing:-.025em}
+  .principle-symbol{width:min(74%,390px);height:auto;filter:brightness(0) invert(1);opacity:.95}
   .brand-stage-caption{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);white-space:nowrap;color:#718093;font-size:.76rem;letter-spacing:.13em;text-transform:uppercase;font-weight:700}
   .trust-strip{border-bottom:1px solid var(--line);background:white}.trust-inner{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:24px 0}.trust-inner p{margin:0;color:#778394;font-size:.78rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase}.trust-pill{display:flex;gap:9px;align-items:center;color:#526174;font-size:.88rem;font-weight:600}.trust-pill i{width:7px;height:7px;border-radius:50%;background:#6d89a8}
   .value-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.value-card{padding:29px;border:1px solid var(--line);border-radius:var(--radius);background:white;transition:.25s}.value-card:hover{transform:translateY(-5px);box-shadow:0 18px 40px #0b25450c;border-color:#cbd6e2}.icon-box{width:46px;height:46px;border-radius:13px;background:#edf2f7;display:grid;place-items:center;color:var(--blue);margin-bottom:25px}.icon-box svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.value-card h3{font:700 1.12rem Manrope;color:var(--blue);margin:0 0 10px}.value-card p{margin:0;color:#718093;font-size:.91rem}
@@ -34,7 +39,7 @@
   .contact-grid{display:grid;grid-template-columns:1fr;max-width:760px;margin:auto}.contact-info h2{font:800 clamp(2rem,4vw,3.1rem)/1.12 Manrope;color:var(--blue);letter-spacing:-.055em;margin:18px 0}.contact-info p{color:#718093}.contact-list{display:grid;gap:17px;margin-top:32px}.contact-item{display:flex;gap:13px;align-items:center;color:#475569;font-size:.9rem}.contact-item a{color:var(--blue);font-weight:700;text-decoration:underline;text-underline-offset:3px}.contact-item span{width:38px;height:38px;display:grid;place-items:center;border-radius:10px;background:#edf2f7;color:var(--blue)}
   .footer{background:#071b33;color:#dce5ee;padding:60px 0 25px}.footer-top{display:flex;justify-content:space-between;gap:50px;padding-bottom:42px;border-bottom:1px solid #ffffff1b}.footer .brand{color:white}.footer-copy{max-width:340px;color:#9cabbc;font-size:.86rem;margin-top:18px}.footer-links{display:flex;gap:70px}.footer-links div{display:grid;align-content:start;gap:11px}.footer-links strong{font-size:.8rem;color:white;margin-bottom:6px}.footer-links a{font-size:.82rem;color:#aab8c7}.footer-links a:hover{color:white}.footer-bottom{display:flex;justify-content:space-between;gap:20px;padding-top:22px;color:#8798ab;font-size:.75rem}
   @media(max-width:900px){.nav-links{gap:17px}.hero-grid{gap:20px}.hero-art{transform:scale(.96)}.approach-grid{gap:38px}.footer-links{gap:35px}}
-  @media(max-width:720px){.wrap{width:min(100% - 36px,var(--max))}.header{height:78px}.brand-logo{width:224px;max-width:62vw}.menu-toggle{display:block}.nav-actions{display:none}.nav-links{display:none;position:absolute;top:71px;left:0;right:0;padding:20px 24px 25px;background:var(--white);border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:18px}.nav-links.open{display:flex}.hero{padding:70px 0 60px}.hero-grid{grid-template-columns:1fr}.hero h1{font-size:clamp(2.6rem,12vw,4rem)}.hero-art{min-height:270px;margin-top:8px;transform:none}.brand-stage{min-height:270px}.brand-stage:before{width:270px;height:270px}.brand-stage:after{width:210px;height:210px}.hero-logo{width:min(100%,430px)}.brand-stage-caption{font-size:.65rem;bottom:0}.trust-inner{flex-wrap:wrap;justify-content:flex-start}.trust-inner p{width:100%}.section{padding:78px 0}.section-head{margin-bottom:34px}.value-grid,.audience-grid{grid-template-columns:1fr}.value-card{padding:25px}.approach-grid{grid-template-columns:1fr}.approach-visual{min-height:320px;order:2}.cta-inner{align-items:flex-start;flex-direction:column}.footer-top{flex-direction:column}.footer-links{gap:40px;flex-wrap:wrap}.footer-bottom{flex-direction:column}.dark-section:after{right:-420px}}
+  @media(max-width:720px){.wrap{width:min(100% - 36px,var(--max))}.header{height:78px}.brand-logo{width:224px;max-width:62vw}.menu-toggle{display:block}.nav-actions{display:none}.nav-links{display:none;position:absolute;top:71px;left:0;right:0;padding:20px 24px 25px;background:var(--white);border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:18px}.nav-links.open{display:flex}.hero{padding:70px 0 60px}.hero-grid{grid-template-columns:1fr}.hero h1{font-size:clamp(2.6rem,12vw,4rem)}.hero-art{min-height:300px;margin-top:8px;transform:none}.brand-stage{min-height:300px}.brand-stage:before{width:270px;height:270px}.brand-stage:after{width:210px;height:210px}.symbol-panel{min-height:270px;padding:30px;width:min(100%,430px)}.hero-symbol{width:min(100%,300px)}.symbol-rule{margin:22px 0 12px}.symbol-panel p{font-size:1rem}.brand-stage-caption{font-size:.65rem;bottom:0}.trust-inner{flex-wrap:wrap;justify-content:flex-start}.trust-inner p{width:100%}.section{padding:78px 0}.section-head{margin-bottom:34px}.value-grid,.audience-grid{grid-template-columns:1fr}.value-card{padding:25px}.approach-grid{grid-template-columns:1fr}.approach-visual{min-height:320px;order:2}.cta-inner{align-items:flex-start;flex-direction:column}.footer-top{flex-direction:column}.footer-links{gap:40px;flex-wrap:wrap}.footer-bottom{flex-direction:column}.dark-section:after{right:-420px}}
   @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
   </style>
 </head>
@@ -46,7 +51,7 @@
       <img class="brand-logo" src="/logo-acervor.svg" alt="ACERVOR">
     </a>
     <nav class="nav-links" id="nav-links" aria-label="Navegação principal">
-      <a href="#solucao">A nossa visão</a><a href="#publicos">Para quem</a><a href="#principios">Princípios</a><a href="#contacto">Contacto</a>
+      <a href="#abordagem">A nossa abordagem</a><a href="#publicos">Para quem</a><a href="#principios">Princípios</a><a href="#contacto">Contacto</a>
     </nav>
     <div class="nav-actions"><a class="btn btn-primary" href="mailto:suporte.acervor@gmail.com">Fale connosco <span class="arrow">↗</span></a></div>
     <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
@@ -56,46 +61,46 @@
 <section class="hero" id="inicio">
   <div class="wrap hero-grid">
     <div>
-      <span class="eyebrow">Tecnologia de recrutamento · Angola</span>
-      <h1>O futuro do recrutamento começa com <em>uma nova perspectiva.</em></h1>
-      <p class="hero-copy">Aproximamos empresas, profissionais de Recursos Humanos e talentos através da tecnologia — para tornar o recrutamento mais inteligente, integrado e humano.</p>
-      <div class="hero-buttons"><a class="btn btn-primary" href="mailto:suporte.acervor@gmail.com">Fale com a ACERVOR <span class="arrow">↗</span></a><a class="btn btn-ghost" href="#solucao">Conheça a nossa visão</a></div>
-      <div class="hero-note"><span class="note-line"></span> Tecnologia ao serviço das pessoas e de melhores decisões.</div>
+      <span class="eyebrow">Empresa angolana · Tecnologia de recrutamento</span>
+      <h1>Tecnologia para transformar <em>o recrutamento.</em></h1>
+      <p class="hero-copy">A ACERVOR desenvolve soluções tecnológicas para modernizar os processos de recrutamento e selecção, aproximando empresas, profissionais de Recursos Humanos e talentos com uma abordagem mais inteligente, integrada e humana.</p>
+      <div class="hero-buttons"><a class="btn btn-primary" href="mailto:suporte.acervor@gmail.com?subject=Contacto%20institucional%20%7C%20ACERVOR">Fale com a ACERVOR <span class="arrow">↗</span></a><a class="btn btn-ghost" href="#abordagem">Conheça a nossa abordagem</a></div>
+      <div class="hero-note"><span class="note-line"></span> Inovar sem comprometer. Evoluir sem perder a confiança.</div>
     </div>
-    <div class="hero-art" aria-label="Identidade visual ACERVOR">
+    <div class="hero-art" aria-label="Símbolo e identidade visual ACERVOR">
       <div class="brand-stage">
-        <img class="hero-logo" src="/logo-acervor.svg" alt="ACERVOR — imagotipo e wordmark">
-        <span class="brand-stage-caption">Tecnologia para transformar o recrutamento</span>
+        <div class="symbol-panel"><img class="hero-symbol" src="/brand-symbol.svg" alt="Símbolo gráfico oficial da ACERVOR"><span class="symbol-rule"></span><p>Uma nova perspectiva<br>sobre o recrutamento.</p></div>
+        <span class="brand-stage-caption">Tecnologia · Inteligência · Pessoas</span>
       </div>
     </div>
   </div>
 </section>
-<div class="trust-strip"><div class="wrap trust-inner"><p>Uma visão para a evolução do recrutamento</p><div class="trust-pill"><i></i> Tecnologia com propósito</div><div class="trust-pill"><i></i> Confiança e transparência</div><div class="trust-pill"><i></i> Pessoas no centro</div></div></div>
-<section class="section" id="solucao">
+<div class="trust-strip"><div class="wrap trust-inner"><p>O que defendemos</p><div class="trust-pill"><i></i> Inovação responsável</div><div class="trust-pill"><i></i> Processos mais claros</div><div class="trust-pill"><i></i> Pessoas no centro</div></div></div>
+<section class="section" id="abordagem">
   <div class="wrap">
-    <div class="section-head"><span class="eyebrow">A nossa visão</span><h2>Não se trata apenas de digitalizar. Trata-se de transformar.</h2><p>Acreditamos que o recrutamento pode evoluir. Questionamos processos limitados e procuramos criar experiências que aproximem as necessidades das organizações das aspirações dos profissionais.</p></div>
+    <div class="section-head"><span class="eyebrow">A nossa abordagem</span><h2>O recrutamento merece ferramentas à altura da sua importância.</h2><p>Encontrar, avaliar e seleccionar talentos é uma decisão relevante para qualquer organização. Acreditamos que a tecnologia pode ajudar a tornar estes processos mais claros, estruturados e eficientes — sem retirar às pessoas o papel central.</p></div>
     <div class="value-grid">
-      <article class="value-card"><div class="icon-box"><svg viewBox="0 0 24 24"><path d="M12 3v3m0 12v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1m0-12.8-2.1 2.1m-8.6 8.6-2.1 2.1"/><circle cx="12" cy="12" r="4"/></svg></div><h3>Transformação</h3><p>Repensar a forma como as organizações encontram, avaliam e seleccionam talentos.</p></article>
-      <article class="value-card"><div class="icon-box"><svg viewBox="0 0 24 24"><rect x="4" y="7" width="16" height="13" rx="2"/><path d="M9 7V5a3 3 0 0 1 6 0v2m-3 4v4"/></svg></div><h3>Tecnologia responsável</h3><p>Desenvolver soluções que promovam eficiência, segurança e clareza em cada etapa.</p></article>
-      <article class="value-card"><div class="icon-box"><svg viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2m7-10a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm9-1a4 4 0 0 0 0-8m4 19v-2a4 4 0 0 0-3-3.87"/></svg></div><h3>Conexão humana</h3><p>Aproximar empresas, profissionais de Recursos Humanos e talentos com respeito e transparência.</p></article>
+      <article class="value-card"><div class="icon-box"><svg viewBox="0 0 24 24"><path d="M12 3v3m0 12v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1m0-12.8-2.1 2.1m-8.6 8.6-2.1 2.1"/><circle cx="12" cy="12" r="4"/></svg></div><h3>Processos mais inteligentes</h3><p>Repensar as etapas de identificação, avaliação e selecção de talentos, com foco em clareza e qualidade.</p></article>
+      <article class="value-card"><div class="icon-box"><svg viewBox="0 0 24 24"><rect x="4" y="7" width="16" height="13" rx="2"/><path d="M9 7V5a3 3 0 0 1 6 0v2m-3 4v4"/></svg></div><h3>Tecnologia com responsabilidade</h3><p>Desenvolver soluções tecnológicas orientadas à eficiência, à privacidade, à segurança e à transparência.</p></article>
+      <article class="value-card"><div class="icon-box"><svg viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2m7-10a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm9-1a4 4 0 0 0 0-8m4 19v-2a4 4 0 0 0-3-3.87"/></svg></div><h3>Relações mais humanas</h3><p>Aproximar organizações, profissionais de RH e talentos, respeitando necessidades, capacidades e aspirações.</p></article>
     </div>
   </div>
 </section>
 <section class="section dark-section" id="publicos">
   <div class="wrap">
-    <div class="section-head"><span class="eyebrow">Um ecossistema, três perspectivas</span><h2>O recrutamento funciona melhor quando todos fazem parte da evolução.</h2><p>A ACERVOR considera as necessidades de cada interveniente e procura criar relações mais claras entre organizações e pessoas.</p></div>
+    <div class="section-head"><span class="eyebrow">Para quem trabalhamos</span><h2>Três públicos. Uma experiência de recrutamento mais coerente.</h2><p>A nossa prioridade inicial é construir relações com empresas e profissionais de Recursos Humanos. Os candidatos são igualmente essenciais à experiência que queremos ajudar a transformar.</p></div>
     <div class="audience-grid">
-      <article class="audience-card"><span class="number">01 / ORGANIZAÇÕES</span><h3>Empresas e instituições</h3><p>Uma perspectiva mais estruturada para encontrar talentos, organizar processos e apoiar decisões de recrutamento.</p></article>
-      <article class="audience-card"><span class="number">02 / ESPECIALISTAS</span><h3>Profissionais de RH</h3><p>Tecnologia que amplia a capacidade dos profissionais, respeitando a sua experiência e responsabilidade.</p></article>
-      <article class="audience-card"><span class="number">03 / TALENTOS</span><h3>Candidatos e profissionais</h3><p>Processos mais compreensíveis, comunicação transparente e respeito pelas pessoas e pelos seus dados.</p></article>
+      <article class="audience-card"><span class="number">01 / PRIORIDADE INSTITUCIONAL</span><h3>Empresas e organizações</h3><p>Uma abordagem tecnológica para apoiar a organização dos processos de recrutamento e as decisões de identificação, avaliação e selecção de talentos.</p></article>
+      <article class="audience-card"><span class="number">02 / PRIORIDADE OPERACIONAL</span><h3>Profissionais de Recursos Humanos</h3><p>Soluções pensadas para apoiar o trabalho dos recrutadores e especialistas de talento, valorizando a sua experiência e responsabilidade.</p></article>
+      <article class="audience-card"><span class="number">03 / PARTE DO ECOSSISTEMA</span><h3>Candidatos e profissionais</h3><p>Uma experiência que deve respeitar as pessoas, tornar as etapas compreensíveis e tratar os dados pessoais com responsabilidade.</p></article>
     </div>
   </div>
 </section>
 <section class="section" id="principios">
   <div class="wrap approach-grid">
-    <div class="approach-visual"><div class="approach-symbol">A.</div><span class="approach-caption">Inovar sem comprometer.</span></div>
+    <div class="approach-visual"><img class="principle-symbol" src="/brand-symbol.svg" alt="" aria-hidden="true"><span class="approach-caption">Inovar sem comprometer.</span></div>
     <div>
-      <div class="section-head"><span class="eyebrow">O que nos orienta</span><h2>Inovação com responsabilidade. Excelência com humanidade.</h2><p>Os princípios da ACERVOR orientam a forma como pensamos tecnologia, construímos relações e procuramos evoluir.</p></div>
+      <div class="section-head"><span class="eyebrow">Princípios da marca</span><h2>Inovação com responsabilidade. Excelência com humanidade.</h2><p>Estes princípios orientam a forma como desenvolvemos soluções, tomamos decisões e construímos relações com todos os públicos.</p></div>
       <div class="principles">
         <div class="principle"><span class="principle-num">01</span><div><h3>Integridade e transparência</h3><p>Agir com honestidade, comunicar com clareza e assumir responsabilidade.</p></div></div>
         <div class="principle"><span class="principle-num">02</span><div><h3>Excelência e melhoria contínua</h3><p>Procurar rigor, qualidade e evolução consistente em cada experiência.</p></div></div>
@@ -106,7 +111,7 @@
   </div>
 </section>
 <section class="section manifesto"><div class="wrap manifesto-inner"><span class="eyebrow">O nosso compromisso</span><blockquote>“O recrutamento merece evoluir.”</blockquote><p>Defendemos um recrutamento mais inteligente, integrado, eficiente e preciso. Um recrutamento que valoriza a informação sem perder a dimensão humana e que utiliza a inovação sem comprometer a confiança.</p></div></section>
-<section class="cta-band"><div class="wrap cta-inner"><div><span class="eyebrow">Vamos construir o próximo capítulo</span><h2>O recrutamento está pronto para uma nova perspectiva.</h2><p>Conheça a ACERVOR e faça parte desta evolução.</p></div><a class="btn btn-primary" href="mailto:suporte.acervor@gmail.com">Iniciar conversa <span class="arrow">↗</span></a></div></section>
+<section class="cta-band"><div class="wrap cta-inner"><div><span class="eyebrow">Uma nova perspectiva</span><h2>Vamos conversar sobre os desafios do recrutamento.</h2><p>Estamos disponíveis para dialogar com organizações e profissionais de Recursos Humanos.</p></div><a class="btn btn-primary" href="mailto:suporte.acervor@gmail.com">Iniciar conversa <span class="arrow">↗</span></a></div></section>
 <section class="section" id="contacto">
   <div class="wrap contact-grid">
     <div class="contact-info"><span class="eyebrow">Contacto institucional</span><h2>Vamos conversar sobre o futuro do recrutamento.</h2><p>Se representa uma organização, trabalha em Recursos Humanos ou pretende conhecer melhor a ACERVOR, estamos disponíveis para iniciar uma conversa.</p>
@@ -115,7 +120,7 @@
   </div>
 </section>
 </main>
-<footer class="footer"><div class="wrap"><div class="footer-top"><div><a class="brand" href="#inicio"><img class="brand-logo" src="/logo-acervor.svg" alt="ACERVOR"></a><p class="footer-copy">Tecnologia para transformar o recrutamento. Uma nova perspectiva sobre a forma como empresas e talentos se encontram.</p></div><div class="footer-links"><div><strong>Explorar</strong><a href="#solucao">A nossa visão</a><a href="#publicos">Para quem</a><a href="#principios">Princípios</a></div><div><strong>Institucional</strong><a href="#contacto">Contacto</a><a href="#inicio">Voltar ao início ↑</a></div></div></div><div class="footer-bottom"><span>© <span id="year"></span> ACERVOR. Todos os direitos reservados.</span><span>Angola · Tecnologia de Recrutamento</span></div></div></footer>
+<footer class="footer"><div class="wrap"><div class="footer-top"><div><a class="brand" href="#inicio"><img class="brand-logo" src="/logo-acervor.svg" alt="ACERVOR"></a><p class="footer-copy">Tecnologia para transformar o recrutamento. Tecnologia para transformar o recrutamento, aproximando organizações, profissionais de RH e talentos.</p></div><div class="footer-links"><div><strong>Explorar</strong><a href="#abordagem">A nossa abordagem</a><a href="#publicos">Para quem</a><a href="#principios">Princípios</a></div><div><strong>Institucional</strong><a href="#contacto">Contacto</a><a href="#inicio">Voltar ao início ↑</a></div></div></div><div class="footer-bottom"><span>© <span id="year"></span> ACERVOR. Todos os direitos reservados.</span><span>Angola · Tecnologia de Recrutamento</span></div></div></footer>
 <script>
   const toggle=document.getElementById('menu-toggle'),links=document.getElementById('nav-links');
   toggle.addEventListener('click',()=>{const open=links.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open));toggle.textContent=open?'×':'☰'});
