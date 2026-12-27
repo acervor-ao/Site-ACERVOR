@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://acervor.vercel.app/sitemap.xml
